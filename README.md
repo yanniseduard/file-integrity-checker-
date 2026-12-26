@@ -1,6 +1,6 @@
 # File integrity checker
 
-A small C program that tells you when a file has been changed or is missing. It is a beginner cybersecurity project.
+A small C program that tells you when a file has been changed or is missing.
 
 It saves a fingerprint of each file you choose. Later, it makes the fingerprints again and compares them. It only reads your files, and the only file it writes is `baseline.txt`.
 
