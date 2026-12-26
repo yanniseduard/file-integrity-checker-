@@ -1,0 +1,7 @@
+# Compiled programs do not belong in the repository
+*.exe
+*.o
+file_checker
+
+# The saved fingerprints describe your own files, so keep them private
+baseline.txt
